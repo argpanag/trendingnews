@@ -1,8 +1,13 @@
 {
-    "generated_at": "2026-12-02T07:41:20+00:00",
+    "generated_at": "2026-12-03T09:58:46+00:00",
     "country": "JP",
-    "total": 11,
+    "total": 13,
     "days": [
+        {
+            "date": "2026-12-03",
+            "count": 2,
+            "file": "2026-12-03.json"
+        },
         {
             "date": "2026-12-02",
             "count": 1,
