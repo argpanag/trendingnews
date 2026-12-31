@@ -1,16 +1,16 @@
 {
-    "generated_at": "2026-12-31T07:47:28+00:00",
+    "generated_at": "2026-12-31T16:06:36+00:00",
     "country": "GB",
-    "total": 78,
+    "total": 79,
     "days": [
         {
             "date": "2026-12-31",
-            "count": 2,
+            "count": 5,
             "file": "2026-12-31.json"
         },
         {
             "date": "2026-12-30",
-            "count": 4,
+            "count": 2,
             "file": "2026-12-30.json"
         },
         {
